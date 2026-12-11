@@ -1,2 +1,0 @@
-# Time-study
-Time study
